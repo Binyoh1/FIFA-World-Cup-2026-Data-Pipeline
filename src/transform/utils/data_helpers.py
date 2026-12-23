@@ -21,7 +21,7 @@ PLAYER_FIELD_MAPPINGS = {
         "field": "numberValue",
         "dtype": pl.UInt8,
     },
-    'value_tranfer_value': {
+    'value_transfer_value': {
         "alias": "transfer_value_eur",
         "field": "numberValue",
         "dtype": pl.UInt32,
